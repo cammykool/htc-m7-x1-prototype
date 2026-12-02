@@ -1,0 +1,101 @@
+
+/system/customize/:
+-rw-r--r-- root     root          125 2013-01-15 06:01 AAInfo.txt
+drwxr-xr-x root     root              2013-01-15 06:01 CID
+drwxr-xr-x root     root              2013-01-15 06:01 MNS
+-rw-r--r-- root     root           54 2013-01-15 06:01 cid_map.xml
+drwxr-xr-x root     root              2013-01-15 06:02 clientid
+-rw-r--r-- root     root           53 2013-01-15 06:01 mns_map.xml
+drwxr-xr-x root     root              2013-01-15 06:01 resource
+
+/system/customize//CID:
+-rw-r--r-- root     root         9093 2013-01-15 06:01 default.xml
+
+/system/customize//MNS:
+-rw-r--r-- root     root        50582 2013-01-15 06:01 default.xml
+
+/system/customize//clientid:
+
+/system/customize//resource:
+-rw-r--r-- root     root          168 2013-01-15 06:01 CCInfo.txt
+-rw-r--r-- root     root       842231 2013-01-15 06:01 CatchMe.mp3
+-rw-r--r-- root     root         7214 2013-01-15 06:01 ConfigH.bin
+-rw-r--r-- root     root         7805 2013-01-15 06:01 ConfigP.bin
+-rw-r--r-- root     root       847455 2013-01-15 06:01 Firefly.mp3
+-rw-r--r-- root     root       119929 2013-01-15 06:01 HTC_Sense5_Boot.mp3
+-rw-r--r-- root     root       848500 2013-01-15 06:01 PlayOn.mp3
+-rw-r--r-- root     root       847455 2013-01-15 06:01 Stargazer.mp3
+-rw-r--r-- root     root        11085 2013-01-15 06:01 allapplication.xml
+-rw-r--r-- root     root        11730 2013-01-15 06:01 allapplication_ATT.xml
+-rw-r--r-- root     root       489472 2013-01-15 06:01 hTC_bootup.zip
+-rw-r--r-- root     root       479504 2013-01-15 06:01 hTC_downanimation.zip
+-rw-r--r-- root     root        14337 2013-01-15 06:01 icon_launcher_active_sync.png
+-rw-r--r-- root     root         8572 2013-01-15 06:01 icon_launcher_gmail.png
+-rw-r--r-- root     root        16961 2013-01-15 06:01 icon_launcher_hotmail.png
+-rw-r--r-- root     root         6503 2013-01-15 06:01 icon_launcher_mail.png
+-rw-r--r-- root     root         7233 2013-01-15 06:01 icon_launcher_yahoo.png
+-rw-r--r-- root     root        25786 2013-01-15 06:01 insert_simcard_ani_001.jpg
+-rw-r--r-- root     root        36555 2013-01-15 06:01 insert_simcard_ani_002.jpg
+-rw-r--r-- root     root        37263 2013-01-15 06:01 insert_simcard_ani_003.jpg
+-rw-r--r-- root     root        38472 2013-01-15 06:01 insert_simcard_ani_004.jpg
+-rw-r--r-- root     root        40947 2013-01-15 06:01 insert_simcard_ani_005.jpg
+-rw-r--r-- root     root        42638 2013-01-15 06:01 insert_simcard_ani_006.jpg
+-rw-r--r-- root     root        44842 2013-01-15 06:01 insert_simcard_ani_007.jpg
+-rw-r--r-- root     root        44050 2013-01-15 06:01 insert_simcard_ani_008.jpg
+-rw-r--r-- root     root        45067 2013-01-15 06:01 insert_simcard_ani_009.jpg
+-rw-r--r-- root     root        45162 2013-01-15 06:01 insert_simcard_ani_010.jpg
+-rw-r--r-- root     root        42158 2013-01-15 06:01 insert_simcard_ani_011.jpg
+-rw-r--r-- root     root        44736 2013-01-15 06:01 insert_simcard_ani_012.jpg
+-rw-r--r-- root     root        46237 2013-01-15 06:01 insert_simcard_ani_013.jpg
+-rw-r--r-- root     root        47253 2013-01-15 06:01 insert_simcard_ani_014.jpg
+-rw-r--r-- root     root        45804 2013-01-15 06:01 insert_simcard_ani_015.jpg
+-rw-r--r-- root     root        46215 2013-01-15 06:01 insert_simcard_ani_016.jpg
+-rw-r--r-- root     root        46381 2013-01-15 06:01 insert_simcard_ani_017.jpg
+-rw-r--r-- root     root        46136 2013-01-15 06:01 insert_simcard_ani_018.jpg
+-rw-r--r-- root     root        43543 2013-01-15 06:01 insert_simcard_ani_019.jpg
+-rw-r--r-- root     root        42127 2013-01-15 06:01 insert_simcard_ani_020.jpg
+-rw-r--r-- root     root        40947 2013-01-15 06:01 insert_simcard_ani_021.jpg
+-rw-r--r-- root     root        38803 2013-01-15 06:01 insert_simcard_ani_022.jpg
+-rw-r--r-- root     root        36980 2013-01-15 06:01 insert_simcard_ani_023.jpg
+-rw-r--r-- root     root        37652 2013-01-15 06:01 insert_simcard_ani_024.jpg
+-rw-r--r-- root     root          677 2013-01-15 06:01 quicklaunch.xml
+-rw-r--r-- root     root          686 2013-01-15 06:01 quicklaunch_ATT.xml
+-rw-r--r-- root     root         4231 2013-01-15 06:01 rp_ac_no_nfc.png
+-rw-r--r-- root     root         4748 2013-01-15 06:01 rp_ac_with_nfc.png
+-rw-r--r-- root     root        11372 2013-01-15 06:01 rp_ce_0560.png
+-rw-r--r-- root     root        13762 2013-01-15 06:01 rp_ce_0560_i.png
+-rw-r--r-- root     root        12332 2013-01-15 06:01 rp_ce_0678.png
+-rw-r--r-- root     root        14755 2013-01-15 06:01 rp_ce_0678_i.png
+-rw-r--r-- root     root        12648 2013-01-15 06:01 rp_ce_0682.png
+-rw-r--r-- root     root        15009 2013-01-15 06:01 rp_ce_0682_i.png
+-rw-r--r-- root     root         9660 2013-01-15 06:01 rp_ce_0700.png
+-rw-r--r-- root     root        12042 2013-01-15 06:01 rp_ce_0700_i.png
+-rw-r--r-- root     root         5082 2013-01-15 06:01 rp_pct.png
+-rw-r--r-- root     root        18677 2013-01-15 06:01 s2dcca705.jpg
+-rw-r--r-- root     root        10274 2013-01-15 06:01 s43a4ec7b.jpg
+-rw-r--r-- root     root        11596 2013-01-15 06:01 s4d5e5f0e.jpg
+-rw-r--r-- root     root        18677 2013-01-15 06:01 s966eeef.jpg
+-rw-r--r-- root     root        10929 2013-01-15 06:01 s980f4135.jpg
+-rw-r--r-- root     root        11245 2013-01-15 06:01 sbd5dc6f8.jpg
+-rw-r--r-- root     root        19084 2013-01-15 06:01 sc16062fb.jpg
+-rw-r--r-- root     root         9081 2013-01-15 06:01 sc8a1ff6b.jpg
+-rw-r--r-- root     root        22781 2013-01-15 06:01 sd32a3a14.jpg
+-rw-r--r-- root     root         8877 2013-01-15 06:01 sfac50f3a.jpg
+-rw-r--r-- root     root       849406 2013-01-15 06:01 wallpapers_a_00.jpg
+-rw-r--r-- root     root       913694 2013-01-15 06:01 wallpapers_a_01.jpg
+-rw-r--r-- root     root       511754 2013-01-15 06:01 wallpapers_a_02.jpg
+-rw-r--r-- root     root       786574 2013-01-15 06:01 wallpapers_a_03.jpg
+-rw-r--r-- root     root       242442 2013-01-15 06:01 wallpapers_a_04.jpg
+-rw-r--r-- root     root       993811 2013-01-15 06:01 wallpapers_a_05.jpg
+-rw-r--r-- root     root      1057751 2013-01-15 06:01 wallpapers_a_06.jpg
+-rw-r--r-- root     root      1300788 2013-01-15 06:01 wallpapers_a_07.jpg
+-rw-r--r-- root     root       933682 2013-01-15 06:01 wallpapers_b_01.jpg
+-rw-r--r-- root     root      1070358 2013-01-15 06:01 wallpapers_b_02.jpg
+-rw-r--r-- root     root      1102015 2013-01-15 06:01 wallpapers_b_03.jpg
+-rw-r--r-- root     root      1131526 2013-01-15 06:01 wallpapers_b_04.jpg
+-rw-r--r-- root     root      2182633 2013-01-15 06:01 wallpapers_b_05.jpg
+-rw-r--r-- root     root      2250037 2013-01-15 06:01 wallpapers_b_06.jpg
+-rw-r--r-- root     root       754865 2013-01-15 06:01 wallpapers_c_01.jpg
+-rw-r--r-- root     root       654976 2013-01-15 06:01 wallpapers_c_02.jpg
+-rw-r--r-- root     root       581177 2013-01-15 06:01 wallpapers_c_03.jpg
+-rw-r--r-- root     root       382316 2013-01-15 06:01 wallpapers_c_04.jpg

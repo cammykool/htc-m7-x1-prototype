@@ -1,0 +1,1 @@
+Linux version 3.4.10-ge43ec82 (root@abm007) (gcc version 4.6.x-google 20120106 (prerelease) (GCC) ) #1 SMP PREEMPT Tue Jan 15 21:23:12 CST 2013

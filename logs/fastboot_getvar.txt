@@ -1,0 +1,49 @@
+### getvar all
+(bootloader) version: 0.5
+(bootloader) version-bootloader: 1.43.0000
+(bootloader) version-baseband: 4A.12.3206.11
+(bootloader) version-cpld: None
+(bootloader) version-microp: None
+(bootloader) version-main: 1.08.502.101
+(bootloader) version-misc: XD SHIP S-OFF
+(bootloader) serialno: [REDACTED]
+(bootloader) imei: [REDACTED]
+(bootloader) meid: [REDACTED]
+(bootloader) product: m7_ul
+(bootloader) platform: HBOOT-8064
+(bootloader) modelid: PN0712000
+(bootloader) cidnum: CWS__001
+(bootloader) battery-status: good
+(bootloader) battery-voltage: 3785mV
+(bootloader) partition-layout: Generic
+(bootloader) security: off
+(bootloader) build-mode: SHIP
+(bootloader) boot-mode: FASTBOOT
+(bootloader) commitno-bootloader: dirty-1f9df100bbe114d91bfa37b64f19d281057a5848
+(bootloader) hbootpreupdate: 11
+(bootloader) gencheckpt: 0
+all: Done!
+Finished. Total time: 0.061s
+### getvar version-bootloader
+version-bootloader: 1.43.0000
+Finished. Total time: 0.003s
+### getvar version-main
+version-main: 1.08.502.101
+Finished. Total time: 0.003s
+### getvar cid
+cid: CWS__001
+Finished. Total time: 0.002s
+### getvar modelid
+modelid: PN0712000
+Finished. Total time: 0.002s
+### getvar security
+security: off
+Finished. Total time: 0.002s
+### oem readcid
+(bootloader) cid: CWS__001
+OKAY [  0.009s]
+Finished. Total time: 0.009s
+### oem readmid
+(bootloader) [ERR] Command error !!!
+OKAY [  0.010s]
+Finished. Total time: 0.010s

@@ -1,0 +1,57 @@
+## soc
+/sys/devices/system/soc/soc0/accessory_chip: 0
+/sys/devices/system/soc/soc0/build_id: 8960A-AAAAANAZA-40000000
+/sys/devices/system/soc/soc0/hw_platform: MTP
+/sys/devices/system/soc/soc0/id: 109
+/sys/devices/system/soc/soc0/platform_subtype: charm
+/sys/devices/system/soc/soc0/platform_version: 65536
+/sys/devices/system/soc/soc0/raw_id: 1813
+/sys/devices/system/soc/soc0/raw_version: 1813
+/sys/devices/system/soc/soc0/version: 2.0
+## cpufreq
+1728000
+384000 486000 594000 702000 810000 918000 1026000 1134000 1242000 1350000 1458000 1566000 1674000 1728000 
+## by-name
+drwxr-xr-x root     root              1969-12-31 17:02 msm_sdcc.1
+/dev/block/platform/*/by-name: No such file or directory
+## selinux
+/system/bin/sh: head: not found
+## fb
+/sys/class/graphics/fb0/msm_fb_type: mipi dsi cmd panel
+/sys/class/graphics/fb0/name: msmfb44_90301
+/sys/class/graphics/fb0/virtual_size: 1080,5760
+## panel props
+/system/bin/sh: grep: not found
+## camera sysfs
+sensor
+awb_cal
+awb_cal_front
+probed_YushanII_id
+videochat
+htccallback
+/sys/android_camera2/sensor: Omnivision ov2722 2.1M
+/sys/android_camera_awb_cal/awb_cal: 
+/sys/android_camera_awb_cal/awb_cal_front: 
+/sys/camera_YushanII_status/probed_YushanII_id: 0x0
+/sys/camera_attrs/videochat: /system/bin/sh: cat: /sys/camera_attrs/videochat: Permission denied
+/sys/camera_htccallback/htccallback: /system/bin/sh: cat: /sys/camera_htccallback/htccallback: Permission denied
+## v4l
+/sys/class/video4linux/v4l-subdev0/name: msm_csiphy
+/sys/class/video4linux/v4l-subdev1/name: msm_csiphy
+/sys/class/video4linux/v4l-subdev2/name: msm_csid
+/sys/class/video4linux/v4l-subdev3/name: msm_csid
+/sys/class/video4linux/v4l-subdev4/name: ispif
+/sys/class/video4linux/v4l-subdev5/name: gesture
+/sys/class/video4linux/v4l-subdev6/name: axi
+/sys/class/video4linux/v4l-subdev7/name: vfe3.2
+/sys/class/video4linux/v4l-subdev8/name: vpe
+/sys/class/video4linux/video0/name: ov2722 4-006c
+/sys/class/video4linux/video1/name: ov2722 4-006c
+/sys/class/video4linux/video100/name: msm_cam_server
+/sys/class/video4linux/video38/name: 
+/sys/class/video4linux/video39/name: 
+## cam libs
+/system/bin/sh: grep: not found
+/system/bin/sh: grep: not found
+## input/sensors
+/system/bin/sh: grep: not found
